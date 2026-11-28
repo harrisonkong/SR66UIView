@@ -1,9 +1,13 @@
 # <img src="./docs/logo256.jpg" width="40" height="40" alt="skyRoute66 logo" style="vertical-align:middle"> SR66UIView
+
+#### An enhanced UIView class for UIKit that provides automatic corner rounding based on view dimensions or a constant radius, adapting dynamically to layout changes and different screen sizes.
+
 ![Swift](https://img.shields.io/static/v1?label=Swift&message=6.0%20or%20above&color=%23FF4400&style=plastic)
 ![iOS](https://img.shields.io/static/v1?label=iOS&message=13.0%20or%20above&color=yellow&style=plastic)
 ![License](https://img.shields.io/static/v1?label=license&message=MIT&color=green&style=plastic)
 ![Category](https://img.shields.io/static/v1?label=category&message=User%20Interface&color=blue&style=plastic)
-## skyRoute66 Enhanced UIView
+
+---
 
 ## VERSION HISTORY
 
@@ -51,7 +55,7 @@ In Xcode, select:
 
 Enter the Git repository URL:
 
-```
+```url
 https://github.com/harrisonkong/SR66UIView
 ```
 
@@ -75,18 +79,18 @@ import SR66UIView
 
 	<img src="./docs/Attribute-Inspector.png" alt="attribute inspector pane screenshot" width="380">
 	
-	  - the 1st one **Auto Corner Rounding** is an on/off switch to control whether automatic corner radius calculation will be enabled.
-	  - the 2nd attribute **Corner Rounding Basis** is an integer that corresponds to the following:
+  - the 1st one **Auto Corner Rounding** is an on/off switch to control whether automatic corner radius calculation will be enabled.
+  - the 2nd attribute **Corner Rounding Basis** is an integer that corresponds to the following:
 	
-		1 = width of the view
-		
-		2 = height of the view
-		
-		3 = shorter edge (width or height) of the view
-		
-		4 = longer edge (width or height) of the view
-		
-		5 = no calculation, set to a constant
+	- 1 = width of the view
+	
+	- 2 = height of the view
+	
+	- 3 = shorter edge (width or height) of the view
+	
+	- 4 = longer edge (width or height) of the view
+	
+	- 5 = no calculation, set to a constant
 
 		- If this is set to a negative number, it will be assumed to be 1.
 		- If this is set to 0, it will default to 3.
@@ -95,7 +99,7 @@ import SR66UIView
 	  - the 3rd atrribute is **Corner Radius Constant** which is a CGFloat. This is only used if the previous attribute is 5 (constant).
 	- the 4th attribute is **Corner Radius Factor** which is a CGFloat that is used to divide the chosen length in the 2nd attribute to calculate the corner radius. For example, if this is set to 24 and the previous attribute is 2 = height, the corner radius will be set to the height of the view divided by 24. Experiment to get the desired result. This attribute is not used if the 2nd attribute is set to 5 (constant).
 	
-	  - The 5th, 6th and 7th attributes are **Border Color**, **Border Alpha**, and **Border Width**. Which are self explanatory.
+  - The 5th, 6th and 7th attributes are **Border Color**, **Border Alpha**, and **Border Width**. Which are self explanatory.
 	
 	In this example, the view has a red border that is 5 points thick.
 
